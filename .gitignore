@@ -1,1 +1,20 @@
+# Directories
 **/*.Identifier
+venv
+
+# Datasets
+**/Animals.zip
+**/Animals
+**/ColorCast.zip
+**/ColorCast
+**/flooddata
+**/PetsImages.zip
+**/PetsImages
+**/animals_lgraph.mat
+**/bestExperimentNetworks.mat
+**/fashionMNIST.mat
+**/satData.mat
+**/antibioticResponse
+**/498708__mbari-mars__mars-20161221h00-hs2p1.wav.gz
+**/498708__mbari-mars__mars-20161221h00-hs2p1.wav
+**/monitoredfan.mat
