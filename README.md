@@ -1,3 +1,3 @@
-# MATLAB Courses
+# MATLAB courses
 
-Self-Paced Online Courses from MathWorks.
+This repository contains exercises from self-paced online courses offered by **MathWorks** that cover selected engineering topics.
